@@ -1,0 +1,106 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-cairo: 'Cairo', 'Inter', sans-serif;
+    --font-tabular: 'JetBrains Mono', monospace;
+  }
+  
+  body {
+    background-color: #0f1419;
+    color: #dee3eb;
+    font-family: 'Cairo', 'Inter', system-ui, sans-serif;
+  }
+}
+
+.font-data-tabular {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.glass-card {
+  background: rgba(30, 35, 41, 0.75);
+  backdrop-filter: blur(12px);
+  border: 1px solid #2B3139;
+}
+
+.glass-panel {
+  background: rgba(23, 28, 34, 0.85);
+  backdrop-filter: blur(16px);
+  border: 1px solid #2B3139;
+}
+
+.pro-glow {
+  box-shadow: 0 0 25px rgba(75, 142, 255, 0.25);
+  border-color: #4b8eff !important;
+}
+
+.glow-blue {
+  box-shadow: 0 0 20px rgba(173, 198, 255, 0.2);
+}
+
+.glow-green {
+  box-shadow: 0 0 15px rgba(0, 192, 118, 0.25);
+}
+
+.glow-red {
+  box-shadow: 0 0 15px rgba(246, 70, 93, 0.25);
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0f1419;
+}
+::-webkit-scrollbar-thumb {
+  background: #2B3139;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #414755;
+}
+
+/* Marquee Animation */
+.marquee {
+  white-space: nowrap;
+  overflow: hidden;
+  display: flex;
+}
+.marquee-content {
+  display: flex;
+  animation: marquee 35s linear infinite;
+}
+.marquee-content:hover {
+  animation-play-state: paused;
+}
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+[dir="ltr"] .marquee-content {
+  animation: marquee-ltr 35s linear infinite;
+}
+@keyframes marquee-ltr {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+/* Chart grid pattern */
+.chart-grid {
+  background-image: 
+    linear-gradient(to right, rgba(65, 71, 85, 0.2) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(65, 71, 85, 0.2) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+/* Pulsing effect */
+.pulse-green {
+  animation: pulse-green 2s infinite;
+}
+@keyframes pulse-green {
+  0%, 100% { opacity: 0.6; }
+  50% { opacity: 1; transform: scale(1.05); }
+}

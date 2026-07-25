@@ -1,0 +1,6 @@
+{
+  "name": "MH Trade Financial",
+  "description": "منصة التداول والاستثمار المالي المتقدمة بأسعار مباشرة وتحليلات الذكاء الاصطناعي وخطط استثمارية احترافية",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
